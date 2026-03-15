@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<title>King's Community</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+height:100vh;
+background:linear-gradient(-45deg,#0f172a,#020617,#111827,#1f2937);
+background-size:400% 400%;
+animation:bg 10s ease infinite;
+color:white;
+text-align:center;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+header{
+padding:80px 20px;
+}
+
+h1{
+font-size:50px;
+margin-bottom:10px;
+}
+
+p{
+color:#cbd5f5;
+margin-bottom:25px;
+}
+
+button{
+background:#5865F2;
+border:none;
+padding:15px 35px;
+font-size:18px;
+border-radius:12px;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+background:#4752c4;
+}
+
+.container{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:40px;
+}
+
+.card{
+background:rgba(17,24,39,0.8);
+backdrop-filter:blur(10px);
+padding:25px;
+margin:15px;
+border-radius:15px;
+width:230px;
+box-shadow:0 0 20px rgba(0,0,0,0.6);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.card h2{
+margin-bottom:10px;
+}
+
+footer{
+margin-top:40px;
+padding:20px;
+color:#9ca3af;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>👑 King's Community</h1>
+
+<p>Servidor de jogos, eventos e comunidade</p>
+
+<a href="https://discord.gg/RgXKf9U2Mh">
+<button>Entrar no servidor</button>
+</a>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+<h2>🎮 Jogos</h2>
+<p>Blox Fruits</p>
+<p>Roube um Brainrot</p>
+<p>Tsunami Brainrot</p>
+</div>
+
+<div class="card">
+<h2>🎉 Eventos</h2>
+<p>Drops</p>
+<p>Sorteios</p>
+<p>Eventos</p>
+</div>
+
+<div class="card">
+<h2>👥 Comunidade</h2>
+<p>Chat Geral</p>
+<p>Comandos</p>
+<p>Mídia</p>
+</div>
+
+</div>
+
+<footer>
+
+<p>© King's Community</p>
+
+</footer>
+
+</body>
+</html>
